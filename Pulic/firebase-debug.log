@@ -1,0 +1,43 @@
+[debug] [2025-12-06T18:46:21.676Z] ----------------------------------------------------------------------
+[debug] [2025-12-06T18:46:21.679Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Joash\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-12-06T18:46:21.680Z] CLI Version:   14.27.0
+[debug] [2025-12-06T18:46:21.680Z] Platform:      win32
+[debug] [2025-12-06T18:46:21.680Z] Node Version:  v22.17.0
+[debug] [2025-12-06T18:46:21.680Z] Time:          Sat Dec 06 2025 21:46:21 GMT+0300 (East Africa Time)
+[debug] [2025-12-06T18:46:21.681Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\PROJECTS
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-12-06T18:47:27.157Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-06T18:47:27.158Z] > authorizing via signed-in user (joashnascimento22@gmail.com)
+[debug] [2025-12-06T18:47:27.159Z] Checked if tokens are valid: true, expires at: 1765050108089
+[debug] [2025-12-06T18:47:27.159Z] Checked if tokens are valid: true, expires at: 1765050108089
+[debug] [2025-12-06T18:47:27.161Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/heartsoflove-f6cdd [none]
+[debug] [2025-12-06T18:47:28.058Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/heartsoflove-f6cdd 403
+[debug] [2025-12-06T18:47:28.058Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/heartsoflove-f6cdd {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2025-12-06T18:47:28.059Z] Request to https://firebase.googleapis.com/v1beta1/projects/heartsoflove-f6cdd had HTTP Error: 403, The caller does not have permission
+[debug] [2025-12-06T18:47:28.492Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/heartsoflove-f6cdd had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\Joash\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\Joash\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:322:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to get Firebase project heartsoflove-f6cdd. Please make sure the project exists and your account has permission to access it.
